@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Standing Waves: String and Pipes | Your Study Material</title>
+<meta name="description" content="See the standing wave on a fixed string, an open pipe and a closed pipe. Count nodes and antinodes and read the wavelength and frequency of every harmonic.">
+<meta name="author" content="Md Rokibul Islam Robin">
+<meta name="theme-color" content="#0E2A2F">
+<link rel="canonical" href="https://mdrokibul.me/simulations/standing-waves.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Your Study Material">
+<meta property="og:title" content="Standing Waves: String and Pipes">
+<meta property="og:description" content="See the standing wave on a fixed string, an open pipe and a closed pipe. Count nodes and antinodes and read the wavelength and frequency of every harmonic.">
+<meta property="og:url" content="https://mdrokibul.me/simulations/standing-waves.html">
+<meta property="og:image" content="https://mdrokibul.me/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Standing Waves: String and Pipes">
+<meta name="twitter:description" content="See the standing wave on a fixed string, an open pipe and a closed pipe. Count nodes and antinodes and read the wavelength and frequency of every harmonic.">
+<meta name="twitter:image" content="https://mdrokibul.me/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Standing Waves: String and Pipes", "url": "https://mdrokibul.me/simulations/standing-waves.html", "description": "See the standing wave on a fixed string, an open pipe and a closed pipe. Count nodes and antinodes and read the wavelength and frequency of every harmonic.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Your Study Material", "url": "https://mdrokibul.me/"}}</script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="../nav.css">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../lab.css">
+<style>.num{font:inherit;font-size:1.05rem;width:100%;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--mist);color:var(--ink)}</style>
+</head>
+<body class="sector-hsc">
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav" data-solid>
+  <div class="wrap">
+    <a class="brand" href="../index.html">Your Study<span> Material</span></a>
+    <nav class="links" id="links" aria-label="Main">
+      <div class="dd"><button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="toolsMenu">Tools <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button><div class="dd-menu" id="toolsMenu"><a href="../portal.html"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><span><b>JKKNIU &amp; ESE Portal</b><small>Official links in one place</small></span></a><a href="../library.html"><i class="fa-solid fa-folder-open" aria-hidden="true"></i><span><b>Batch Library</b><small>Shared ESE study materials</small></span></a><a href="../sound-meter.html"><i class="fa-solid fa-ear-listen" aria-hidden="true"></i><span><b>Sound Level Meter</b><small>Measure noise with your phone</small></span></a><a href="../soil-texture.html"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span><b>Soil Texture Triangle</b><small>Plot sand, silt and clay</small></span></a><a href="../rock-cycle.html"><i class="fa-solid fa-gem" aria-hidden="true"></i><span><b>Rock Cycle Simulator</b><small>Weathering to metamorphism</small></span></a><a href="../gis-map.html"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i><span><b>GIS Area Explorer</b><small>Boundary, topography, pollution</small></span></a><a href="../gis-lab.html"><i class="fa-solid fa-satellite" aria-hidden="true"></i><span><b>WebGIS Lab</b><small>DEM profiles and GEE scripts</small></span></a><a href="../field-notebook.html"><i class="fa-solid fa-person-hiking" aria-hidden="true"></i><span><b>Field Notebook</b><small>Phone-only field measurements</small></span></a><a href="../water-quality.html"><i class="fa-solid fa-droplet" aria-hidden="true"></i><span><b>Water Quality</b><small>WQI against WHO and BD limits</small></span></a><a href="../field-tracker.html"><i class="fa-solid fa-route" aria-hidden="true"></i><span><b>Field Tracker</b><small>GPS track and waypoints</small></span></a><a href="../ecology-quadrat.html"><i class="fa-solid fa-table-cells" aria-hidden="true"></i><span><b>Quadrat Counter</b><small>Tally species, diversity indices</small></span></a><a class="on" href="../simulations/index.html"><i class="fa-solid fa-industry" aria-hidden="true"></i><span><b>Air Dispersion</b><small>Gaussian plume from a stack</small></span></a><a href="../eia-field.html"><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><span><b>EIA Field Visit Kit</b><small>Baseline checklist and impact matrix</small></span></a><a href="../ee-analyzer.html"><i class="fa-solid fa-earth-asia" aria-hidden="true"></i><span><b>Earth Engine</b><small>Satellite analysis of any area</small></span></a><a href="../weather.html"><i class="fa-solid fa-cloud-sun-rain" aria-hidden="true"></i><span><b>EcoLens Weather</b><small>Your photo plus live weather and rain chance</small></span></a><a href="../atmosphere-sim.html"><i class="fa-solid fa-earth-asia" aria-hidden="true"></i><span><b>Atmosphere Simulator</b><small>Three-cell circulation model</small></span></a></div></div>
+      <a href="../eia.html" title="Environmental impact assessment">EIA</a>
+      <a href="../hsc.html" title="Higher secondary, classes 11 and 12">HSC</a>
+      <a href="../ssc.html" title="Secondary, classes 9 and 10">SSC</a>
+      <a href="index.html" aria-current="page">Simulations</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch to dark theme"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<div class="page-hero">
+  <div class="wrap">
+    <div class="trail"><a href="../hsc.html">HSC labs</a></div>
+    <h1>Standing Waves: String and Pipes</h1>
+    <p>Pick a harmonic and watch the wave. The nodes stay still, the antinodes swing, and the frequency follows from the length.</p>
+  </div>
+</div>
+<main id="main" class="lab-main">
+<div class="wrap">
+<div class="lab">
+  <div class="box">
+    <canvas class="stage" id="cv" style="height:clamp(260px,34vw,320px)" role="img" aria-label="A standing wave on a string or in a pipe, with nodes and antinodes marked"></canvas>
+    <div class="reads" aria-live="polite">
+      <div class="read"><small>Wavelength &lambda;</small><b id="rL"></b></div>
+      <div class="read"><small>Frequency f</small><b id="rF"></b></div>
+      <div class="read"><small>Fundamental f&#8321;</small><b id="rF1"></b></div>
+      <div class="read"><small>Nodes / antinodes</small><b id="rNA"></b></div>
+    </div>
+    <div class="verdict" id="msg"></div>
+  </div>
+  <div class="box">
+    <h2>Choose the system</h2>
+    <div class="seg" id="sys" role="group" aria-label="System"><button type="button" data-v="str" aria-pressed="true">String</button><button type="button" data-v="open" aria-pressed="false">Open pipe</button><button type="button" data-v="closed" aria-pressed="false">Closed pipe</button></div>
+    <label class="ctl"><span>Mode (harmonic) <output id="nO"></output></span><input type="range" id="n" min="1" max="6" step="1" value="2"></label>
+    <label class="ctl"><span>Length L <output id="LO"></output></span><input type="range" id="len" min="0.5" max="2" step="0.05" value="1"></label>
+    <label class="ctl" id="vBox"><span>Wave speed on the string <output id="vO"></output></span><input type="range" id="v" min="50" max="400" step="10" value="200"></label>
+    <div class="acts"><button class="go main" type="button" id="pp">Pause</button></div>
+    <p class="fine" id="note"></p>
+  </div>
+</div>
+<div class="cols">
+  <div class="box">
+    <h2>Try this</h2>
+    <ul>
+      <li>On the string, go through modes 1 to 6. Count the nodes and antinodes each time, and watch the frequency rise in equal steps.</li>
+      <li>Make the string shorter. Does the fundamental frequency go up or down?</li>
+      <li>Switch to the closed pipe. It only allows the odd harmonics: 1, 3, 5, and so on.</li>
+      <li>Compare the open pipe and the closed pipe of the same length. Which one has the lower fundamental?</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h2>The equations</h2>
+    <div class="eq">String and open pipe: &lambda; = 2L / n &nbsp;&nbsp; f = n v / 2L</div>
+    <div class="eq">Closed pipe: &lambda; = 4L / (2m &minus; 1) &nbsp;&nbsp; f = (2m &minus; 1) v / 4L</div>
+    <div class="eq">Node: no motion &nbsp;&nbsp; Antinode: largest motion</div>
+    <p class="fine">Pipes use the speed of sound, 340 m/s. In the pipe pictures the curve shows how far the air moves along the pipe at each point, drawn sideways to be readable. The vibration on the screen is slowed down; the frequency in the box is the real one.</p>
+  </div>
+</div>
+</div>
+</main>
+<footer>&copy; 2026 Md Rokibul Islam Robin &middot; <a href="../eia.html">EIA</a> &middot; <a href="../hsc.html">HSC</a> &middot; <a href="../ssc.html">SSC</a> &middot; <a href="../about.html">About</a> &middot; A student project, not an official JKKNIU or NCTB website.</footer>
+<script src="../site.js"></script>
+<script src="../lab.js"></script>
+<script>
+(function () {
+  var L = Lab, t = 0, sys = 'str', V = 340;
+  var sysGet = L.seg('sys', function (s) { sys = s; update(); });
+  function P() {
+    var len = L.val('len'), n = L.val('n'), v = sys === 'str' ? L.val('v') : V, h = sys === 'closed' ? 2 * n - 1 : n, lam, f, f1;
+    if (sys === 'closed') { lam = 4 * len / h; f1 = v / (4 * len); } else { lam = 2 * len / h; f1 = v / (2 * len); }
+    f = h * f1; var nodes, anti, nodeX = [], antiX = [], j;
+    if (sys === 'str') { for (j = 0; j <= h; j++) nodeX.push(j * len / h); for (j = 0; j < h; j++) antiX.push((j + .5) * len / h); }
+    else if (sys === 'open') { for (j = 0; j <= h; j++) antiX.push(j * len / h); for (j = 0; j < h; j++) nodeX.push((j + .5) * len / h); }
+    else { for (j = 0; j <= (h - 1) / 2; j++) { nodeX.push(2 * len * j / h); antiX.push(len * (2 * j + 1) / h); } }
+    return { len: len, n: n, v: v, h: h, lam: lam, f: f, f1: f1, nodeX: nodeX, antiX: antiX };
+  }
+  function shape(p, x) { return sys === 'str' ? Math.sin(p.h * Math.PI * x / p.len) : sys === 'open' ? Math.cos(p.h * Math.PI * x / p.len) : Math.sin(p.h * Math.PI * x / (2 * p.len)); }
+  var run = L.loop(function (dt) { t += dt; cv.redraw(); });
+  var cv = L.canvas(L.$('cv'), function (ctx, w, h, c) {
+    ctx.clearRect(0, 0, w, h); var p = P(), padL = 30, padR = 30, W = w - padL - padR, cy = h / 2 - 6, A = h * 0.27;
+    function X(x) { return padL + x / p.len * W; }
+    if (sys === 'str') { ctx.fillStyle = c.ink; ctx.fillRect(padL - 10, cy - 34, 10, 68); ctx.fillRect(padL + W, cy - 34, 10, 68); }
+    else { ctx.strokeStyle = c.ink; ctx.lineWidth = 4; var top = cy - A - 14, bot = cy + A + 14; ctx.beginPath(); ctx.moveTo(padL, top); ctx.lineTo(padL + W, top); ctx.moveTo(padL, bot); ctx.lineTo(padL + W, bot); ctx.stroke(); if (sys === 'closed') { ctx.fillStyle = c.ink; ctx.fillRect(padL - 8, top - 2, 10, bot - top + 4); } L.text(ctx, sys === 'closed' ? 'closed end' : 'open end', padL, bot + 18, c.soft, 11, 'center'); L.text(ctx, 'open end', padL + W, bot + 18, c.soft, 11, 'center'); }
+    L.line(ctx, padL, cy, padL + W, cy, c.line, 1.2, true);
+    var ph = Math.cos(2 * Math.PI * 0.7 * t);
+    [1, -1].forEach(function (sg) { ctx.strokeStyle = c.line; ctx.lineWidth = 2; ctx.beginPath(); for (var i = 0; i <= 200; i++) { var x = p.len * i / 200, y = cy - sg * A * Math.abs(shape(p, x)) * 0 - sg * A * shape(p, x) * 1; var yy = cy - sg * A * shape(p, x); if (i) ctx.lineTo(X(x), yy); else ctx.moveTo(X(x), yy); } ctx.stroke(); });
+    ctx.strokeStyle = c.sec; ctx.lineWidth = 4; ctx.beginPath(); for (var i = 0; i <= 300; i++) { var x = p.len * i / 300, yy = cy - A * ph * shape(p, x); if (i) ctx.lineTo(X(x), yy); else ctx.moveTo(X(x), yy); } ctx.stroke();
+    p.nodeX.forEach(function (x) { ctx.fillStyle = c.bad; ctx.beginPath(); ctx.arc(X(x), cy, 6, 0, 7); ctx.fill(); L.text(ctx, 'N', X(x), cy + 22 + (sys === 'str' ? 0 : 0), c.bad, 12, 'center', 800); });
+    p.antiX.forEach(function (x) { ctx.strokeStyle = c.river; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X(x), cy - A * ph * shape(p, x), 6, 0, 7); ctx.stroke(); L.text(ctx, 'A', X(x), cy - A - (sys === 'str' ? 14 : 24), c.river, 12, 'center', 800); });
+    L.text(ctx, 'N = node (no motion)    A = antinode (largest motion)', w - 10, h - 8, c.soft, 11, 'right');
+    L.text(ctx, 'λ = ' + p.lam.toFixed(2) + ' m', 10, 18, c.ink, 13, 'left', 800);
+  });
+  function update() {
+    var p = P(), mx = sys === 'closed' ? 'odd harmonic ' + p.h : p.h === 1 ? 'fundamental' : 'harmonic ' + p.h;
+    L.$('vBox').hidden = sys !== 'str'; L.out('nO', sys === 'closed' ? (p.h + (p.h === 1 ? ' (fundamental)' : '')) : p.h === 1 ? '1 (fundamental)' : String(p.h));
+    L.out('LO', p.len.toFixed(2) + ' m'); L.out('vO', p.v + ' m/s');
+    L.out('rL', p.lam.toFixed(3) + ' m'); L.out('rF', p.f.toFixed(1) + ' Hz'); L.out('rF1', p.f1.toFixed(1) + ' Hz'); L.out('rNA', p.nodeX.length + ' / ' + p.antiX.length);
+    L.out('msg', sys === 'str' ? 'Both ends are fixed, so both ends are nodes. Any whole number of half-wavelengths fits.' : sys === 'open' ? 'Both ends are open, so both ends are antinodes. Any whole number of half-wavelengths fits.' : 'One end closed (node), one end open (antinode). Only odd multiples of a quarter-wavelength fit.');
+    L.out('note', sys === 'closed' ? 'Mode ' + L.val('n') + ' is the ' + p.h + (p.h === 1 ? 'st' : p.h === 3 ? 'rd' : 'th') + ' harmonic: L = ' + p.h + ' × λ/4.' : 'L = ' + p.h + ' × λ/2.');
+    cv.redraw();
+  }
+  L.on(['n', 'len', 'v'], update);
+  L.$('pp').addEventListener('click', function () { if (run.running()) { run.stop(); this.textContent = 'Play'; } else { run.start(); this.textContent = 'Pause'; } });
+  if (!L.reduce) run.start(); else L.$('pp').textContent = 'Play';
+})();
+</script>
+</body>
+</html>
